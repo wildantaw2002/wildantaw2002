@@ -1,5 +1,14 @@
-## Hi there 👋
+# Halo semua! 
 
+Perkenalkan nama saya **Wildan Taufiqurrahman.** <br>
+
+Saya seorang **Mahasiswa Semester Akhir** di [Universitas Brawijaya](https://www.ub.ac.id).<br>
+
+Saya adalah mahasiswa D-III Jurusan Teknologi Informasi yang tertarik di bidang AI Engineer.<br>
+
+Saya juga memiliki beberapa pengalaman terkait pengembangan website dan juga lomba Karya Tulis Ilmiah tingkat nasional.<br>
+
+Jika kamu tertarik untuk berkenalan denganku, silakan ikuti akun [Linkedin](https://www.linkedin.com/in/wildan-taufiqurrahman-955177246/) ku ya.
 <!--
 **wildantaw2002/wildantaw2002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
