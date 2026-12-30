@@ -2,11 +2,11 @@
 
 Perkenalkan nama saya **Wildan Taufiqurrahman.** <br>
 
-Saya seorang **Mahasiswa Semester Akhir** di [Universitas Brawijaya](https://www.ub.ac.id).<br>
+Saya seorang **Fresh Graduated** di [Universitas Brawijaya](https://www.ub.ac.id).<br>
 
-Saya adalah mahasiswa D-III Jurusan Teknologi Informasi yang tertarik di bidang AI Engineer.<br>
+Saya adalah mahasiswa D-III Jurusan Teknologi Informasi yang tertarik di bidang Web Development.<br>
 
-Saya juga memiliki beberapa pengalaman terkait pengembangan website dan juga lomba Karya Tulis Ilmiah tingkat nasional.<br>
+Saya juga memiliki beberapa pengalaman terkait pengembangan AI Engineer dan juga lomba Karya Tulis Ilmiah tingkat nasional.<br>
 
 Jika kamu tertarik untuk berkenalan denganku, silakan ikuti akun [Linkedin](https://www.linkedin.com/in/wildan-taufiqurrahman-955177246/) ku ya.
 
@@ -23,12 +23,8 @@ Jika kamu tertarik untuk berkenalan denganku, silakan ikuti akun [Linkedin](http
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
+- 🔭 I’m currently working on Aneka Ekspedisi as Web Developer
+- 🌱 I’m currently learning Java Script
+- 👯 I’m looking to collaborate on Web Development
 - 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 -->
